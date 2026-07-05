@@ -46,7 +46,7 @@ async def create_book(book_data: Book) -> dict:
     return new_book
     pass
 
-@app.get("/book/{book_id}")
+@app.get("/book")
 async def get_book(book_id: int) -> dict:
     for book in books:
         if book_id == book["id"]:
@@ -55,7 +55,7 @@ async def get_book(book_id: int) -> dict:
 
 
 @app.put( 
-            "/book/{book_id}", 
+            "/book", 
             response_model=Book, 
             status_code=status.HTTP_202_ACCEPTED, 
             description="API for updating a book based on id"
