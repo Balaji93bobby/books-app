@@ -8,4 +8,5 @@ dependencies = [
     "asyncpg>=0.31.0",
     "fastapi[all,standard]>=0.139.0",
     "pydantic-settings>=2.14.2",
+    "sqlmodel>=0.0.39",
 ]
